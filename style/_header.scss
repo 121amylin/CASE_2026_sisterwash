@@ -7,6 +7,13 @@
   z-index: 999;
   background-image: linear-gradient(to left, #084EB0, #00A2E0);
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+  background-image: url(../images/bg2.png);
+  background-size: cover;
+  background-position: center center;
+  @media (max-width: 991px) {
+     background-position: center bottom;
+    
+  }
 
   .logo {
     img {
