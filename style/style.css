@@ -75,7 +75,7 @@ a {
   z-index: 999;
   background-image: linear-gradient(to left, #084EB0, #00A2E0);
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
-  background-image: url(../images/bg2.png);
+  background-image: linear-gradient(to right, rgba(26, 111, 235, 0.5), rgba(0, 0, 0, 0)), url(../images/bg2.png);
   background-size: cover;
   background-position: center center;
 }
@@ -297,7 +297,7 @@ a {
     background-color: transparent;
     padding: 6px 10px;
     color: #fff;
-    text-shadow: 0 0 5px rgb(0, 0, 0);
+    text-shadow: 0 0 2px rgb(0, 0, 0);
   }
 }
 #navbarTogglerDemo01 .navbar-nav > li + li {
